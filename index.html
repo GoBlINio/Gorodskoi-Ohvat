@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Онлайн-агентство интернет-рекламы «Городской охват» — продвижение локального бизнеса Волгоградской области и масштабирование продаж по всей стране. Бесплатный аудит рекламы.">
+  <title>Городской охват — агентство интернет-рекламы | Волгоград и вся Россия</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- Фиксированная шапка с навигацией -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#hero" aria-label="Городской охват — на главную">
+        <img class="logo__icon" src="assets/logo.svg" alt="" width="40" height="40">
+        <span class="logo__text">
+          <span class="logo__name">Городской охват</span>
+          <span class="logo__tagline">Digital-агентство</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#about">О нас</a></li>
+          <li><a class="nav__link" href="#cases">Кейсы</a></li>
+          <li><a class="nav__link" href="#services">Услуги</a></li>
+          <li><a class="nav__link" href="#team">Команда</a></li>
+          <li><a class="nav__link" href="#contacts">Контакты</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav__cta" href="#audit">Бесплатный аудит</a>
+      </nav>
+
+      <button
+        class="burger"
+        id="burger"
+        type="button"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Главный экран (Hero) -->
+    <section class="hero" id="hero">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="hero__badge">
+            <span class="hero__badge-dot" aria-hidden="true"></span>
+            Волгоградская область и вся Россия
+          </div>
+          <h1 class="hero__title">Знаем Волгоград, продаем по всей стране!</h1>
+          <p class="hero__subtitle">
+            Настраиваем таргетированную, контекстную рекламу и SMM для малого и среднего бизнеса.
+            Помогаем региональным брендам стабильно получать целевые заявки и масштабироваться на федеральный рынок.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--accent btn--lg" href="#audit">Получить бесплатный аудит</a>
+            <a class="btn btn--outline-light btn--lg" href="#cases">Смотреть кейсы</a>
+          </div>
+          <ul class="hero__trust" aria-label="Ключевые преимущества">
+            <li class="hero__trust-item">
+              <span class="hero__trust-value">24 ч</span>
+              <span class="hero__trust-label">срок подготовки аудита</span>
+            </li>
+            <li class="hero__trust-item">
+              <span class="hero__trust-value">120+</span>
+              <span class="hero__trust-label">запущенных проектов</span>
+            </li>
+            <li class="hero__trust-item">
+              <span class="hero__trust-value">от 320%</span>
+              <span class="hero__trust-label">средний ROMI клиентов</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <img
+            class="hero__illustration"
+            src="assets/hero-analytics.svg"
+            alt="Аналитическая панель роста рекламных кампаний агентства Городской охват"
+            width="520"
+            height="380"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел О нас -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">О нас</span>
+          <h2 class="section__title">Локальная экспертиза с федеральным масштабом</h2>
+          <p class="section__subtitle">
+            Мы понимаем поведение аудитории в Волгограде, Волжском и области, умеем считать экономику малого и среднего бизнеса и превращаем рекламный бюджет в прогнозируемый поток клиентов.
+          </p>
+        </div>
+
+        <div class="values-grid">
+          <article class="value-card">
+            <div class="value-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="value-card__title">Надёжность</h3>
+            <p class="value-card__text">
+              Работаем по договору с прозрачной отчётностью каждую неделю. Все рекламные кабинеты принадлежат вам — без скрытых комиссий и привязки к подрядчику.
+            </p>
+          </article>
+
+          <article class="value-card">
+            <div class="value-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 6v6l4 2"/>
+              </svg>
+            </div>
+            <h3 class="value-card__title">Экспертность</h3>
+            <p class="value-card__text">
+              Сертифицированные специалисты по Яндекс Директ, ВКонтакте и сквозной аналитике. Глубоко изучаем нишу и конкурентов до запуска первой кампании.
+            </p>
+          </article>
+
+          <article class="value-card">
+            <div class="value-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/>
+                <path d="m19 9-5 5-4-4-3 3"/>
+              </svg>
+            </div>
+            <h3 class="value-card__title">Ориентация на результат</h3>
+            <p class="value-card__text">
+              Нам важны не просто клики и показы, а реальная стоимость заявки, окупаемость инвестиций (ROMI) и рост выручки вашего бизнеса.
+            </p>
+          </article>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stats-strip__item">
+            <span class="stats-strip__num">5 лет</span>
+            <span class="stats-strip__desc">на рынке интернет-рекламы</span>
+          </div>
+          <div class="stats-strip__item">
+            <span class="stats-strip__num">42 региона</span>
+            <span class="stats-strip__desc">география продаж наших клиентов</span>
+          </div>
+          <div class="stats-strip__item">
+            <span class="stats-strip__num">87%</span>
+            <span class="stats-strip__desc">клиентов работают с нами от 1 года</span>
+          </div>
+          <div class="stats-strip__item">
+            <span class="stats-strip__num">0 ₽</span>
+            <span class="stats-strip__desc">стоимость первичного аудита</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел Кейсы (слайдер с цифрами роста клиентов) -->
+    <section class="section section--tinted" id="cases">
+      <div class="container">
+        <div class="section__header section__header--row">
+          <div>
+            <span class="section__eyebrow">Кейсы</span>
+            <h2 class="section__title">Измеримый рост бизнеса наших клиентов</h2>
+            <p class="section__subtitle">
+              Листайте слайдер, чтобы увидеть реальные цифры до и после запуска рекламы.
+            </p>
+          </div>
+          <div class="slider-controls" aria-label="Управление слайдером кейсов">
+            <button class="slider-btn" id="casePrev" type="button" aria-label="Предыдущий кейс">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6"/>
+              </svg>
+            </button>
+            <button class="slider-btn" id="caseNext" type="button" aria-label="Следующий кейс">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="cases-slider" id="casesSlider" role="region" aria-roledescription="carousel" aria-label="Кейсы клиентов">
+          <div class="cases-slider__viewport">
+            <div class="cases-slider__track" id="casesTrack">
+              <!-- Кейс 1 -->
+              <article class="case-slide" aria-label="Кейс 1 из 4">
+                <div class="case-slide__info">
+                  <div class="case-slide__tags">
+                    <span class="tag">Таргет + SMM</span>
+                    <span class="tag tag--outline">г. Волгоград</span>
+                  </div>
+                  <h3 class="case-slide__title">Сеть локальных кофеен и кейтеринга «ВолгаБрю»</h3>
+                  <p class="case-slide__desc">
+                    Задача: увеличить число корпоративных заказов на кейтеринг и привлечь новых гостей в 3 кофейни Центрального и Ворошиловского районов. Настроили геотаргетинг в радиусе 3 км и запустили лид-магнит во ВКонтакте.
+                  </p>
+                  <div class="case-slide__compare">
+                    <div class="compare-box">
+                      <span class="compare-box__label">Было до старта</span>
+                      <span class="compare-box__value">34 заявки / мес</span>
+                    </div>
+                    <div class="compare-box compare-box--after">
+                      <span class="compare-box__label">Стало через 2 месяца</span>
+                      <span class="compare-box__value">116 заявок / мес</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="case-slide__metrics">
+                  <div class="metric-card metric-card--highlight">
+                    <span class="metric-card__value">+241%</span>
+                    <span class="metric-card__label">рост заявок на кейтеринг</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">380%</span>
+                    <span class="metric-card__label">окупаемость рекламы (ROMI)</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">-42%</span>
+                    <span class="metric-card__label">снижение стоимости лида</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">1,9&nbsp;млн&nbsp;₽</span>
+                    <span class="metric-card__label">выручка за 3 месяца</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Кейс 2 -->
+              <article class="case-slide" aria-label="Кейс 2 из 4">
+                <div class="case-slide__info">
+                  <div class="case-slide__tags">
+                    <span class="tag">Контекстная реклама</span>
+                    <span class="tag tag--outline">Волгоград → РФ</span>
+                  </div>
+                  <h3 class="case-slide__title">Производитель оконных конструкций «ЮгПрофиль»</h3>
+                  <p class="case-slide__desc">
+                    Задача: выйти с дилерскими предложениями за пределы Волгоградской области на рынок ЮФО и Центральной России. Пересобрали семантику в Яндекс Директ, разделили B2B- и розничные кампании, подключили коллтрекинг.
+                  </p>
+                  <div class="case-slide__compare">
+                    <div class="compare-box">
+                      <span class="compare-box__label">Было до старта</span>
+                      <span class="compare-box__value">19 дилеров / 1 регион</span>
+                    </div>
+                    <div class="compare-box compare-box--after">
+                      <span class="compare-box__label">Стало через 4 месяца</span>
+                      <span class="compare-box__value">79 заявок в 18 регионах</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="case-slide__metrics">
+                  <div class="metric-card metric-card--highlight">
+                    <span class="metric-card__value">+315%</span>
+                    <span class="metric-card__label">целевых B2B-обращений</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">18</span>
+                    <span class="metric-card__label">новых регионов отгрузок</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">840 ₽</span>
+                    <span class="metric-card__label">средняя цена оптового лида</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">+14,2&nbsp;млн&nbsp;₽</span>
+                    <span class="metric-card__label">доп. оборот по контрактам</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Кейс 3 -->
+              <article class="case-slide" aria-label="Кейс 3 из 4">
+                <div class="case-slide__info">
+                  <div class="case-slide__tags">
+                    <span class="tag">Контекст + Таргет</span>
+                    <span class="tag tag--outline">г. Волгоград</span>
+                  </div>
+                  <h3 class="case-slide__title">Семейная стоматология «ДентаПлюс»</h3>
+                  <p class="case-slide__desc">
+                    Задача: загрузить расписание врачей по направлениям имплантации и ортодонтии. Провели аудит старых кампаний, отключили нецелевые площадки в РСЯ и запустили квиз-лиды в соцсетях.
+                  </p>
+                  <div class="case-slide__compare">
+                    <div class="compare-box">
+                      <span class="compare-box__label">Было до старта</span>
+                      <span class="compare-box__value">CPL 1 450 ₽ / загрузка 58%</span>
+                    </div>
+                    <div class="compare-box compare-box--after">
+                      <span class="compare-box__label">Стало через 6 недель</span>
+                      <span class="compare-box__value">CPL 620 ₽ / загрузка 94%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="case-slide__metrics">
+                  <div class="metric-card metric-card--highlight">
+                    <span class="metric-card__value">+185%</span>
+                    <span class="metric-card__label">первичных записей на приём</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">-57%</span>
+                    <span class="metric-card__label">снижение цены обращения</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">94%</span>
+                    <span class="metric-card__label">загруженность кресел клиники</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">410%</span>
+                    <span class="metric-card__label">возврат инвестиций (ROMI)</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Кейс 4 -->
+              <article class="case-slide" aria-label="Кейс 4 из 4">
+                <div class="case-slide__info">
+                  <div class="case-slide__tags">
+                    <span class="tag">SMM + Таргет</span>
+                    <span class="tag tag--outline">Волжский → Вся РФ</span>
+                  </div>
+                  <h3 class="case-slide__title">Мастерская авторской мебели «Дуб и Сталь»</h3>
+                  <p class="case-slide__desc">
+                    Задача: наладить продажи дизайнерской мебели в стиле лофт из Волжского с доставкой по всей России. Упаковали сообщество, запустили серию прогревающих видео-кейсов и таргет на владельцев квартир в новостройках.
+                  </p>
+                  <div class="case-slide__compare">
+                    <div class="compare-box">
+                      <span class="compare-box__label">Было до старта</span>
+                      <span class="compare-box__value">22 заказа / только область</span>
+                    </div>
+                    <div class="compare-box compare-box--after">
+                      <span class="compare-box__label">Стало через 3 месяца</span>
+                      <span class="compare-box__value">94 заказа / 27 городов РФ</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="case-slide__metrics">
+                  <div class="metric-card metric-card--highlight">
+                    <span class="metric-card__value">+410%</span>
+                    <span class="metric-card__label">рост целевых охватов</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">128</span>
+                    <span class="metric-card__label">квалифицированных лидов / мес</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">86&nbsp;000&nbsp;₽</span>
+                    <span class="metric-card__label">средний чек заказа</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-card__value">27</span>
+                    <span class="metric-card__label">городов доставки по стране</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="slider-footer">
+            <div class="slider-dots" id="casesDots" role="tablist" aria-label="Выбор кейса">
+              <button class="slider-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Кейс 1: ВолгаБрю" data-slide="0"></button>
+              <button class="slider-dot" type="button" role="tab" aria-selected="false" aria-label="Кейс 2: ЮгПрофиль" data-slide="1"></button>
+              <button class="slider-dot" type="button" role="tab" aria-selected="false" aria-label="Кейс 3: ДентаПлюс" data-slide="2"></button>
+              <button class="slider-dot" type="button" role="tab" aria-selected="false" aria-label="Кейс 4: Дуб и Сталь" data-slide="3"></button>
+            </div>
+            <span class="slider-counter" id="casesCounter">01 / 04</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел Услуги -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Услуги</span>
+          <h2 class="section__title">Инструменты привлечения клиентов под ваши задачи</h2>
+          <p class="section__subtitle">
+            Подбираем связку рекламных каналов индивидуально после бесплатного аудита вашего бизнеса и конкурентов.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Таргет -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <circle cx="12" cy="12" r="6"/>
+                  <circle cx="12" cy="12" r="2"/>
+                </svg>
+              </div>
+              <span class="service-card__badge">Быстрый старт</span>
+            </div>
+            <h3 class="service-card__title">Таргетированная реклама</h3>
+            <p class="service-card__desc">
+              Точный показ объявлений вашей целевой аудитории в ВКонтакте, Telegram Ads и на партнёрских площадках по географии Волгограда или всей России.
+            </p>
+            <ul class="service-card__list">
+              <li>Сегментация аудитории по интересам и геолокации</li>
+              <li>Создание продающих креативов и офферов</li>
+              <li>A/B-тестирование связок и ретаргетинг</li>
+              <li>Еженедельная оптимизация стоимости лида</li>
+            </ul>
+            <div class="service-card__footer">
+              <div class="service-card__price">
+                <span class="service-card__price-label">Стоимость ведения</span>
+                <span class="service-card__price-value">от 25 000 ₽ / мес</span>
+              </div>
+              <a class="btn btn--primary btn--full service-cta" href="#audit" data-service="Таргетированная реклама">
+                Заказать аудит
+              </a>
+            </div>
+          </article>
+
+          <!-- Контекст -->
+          <article class="service-card service-card--featured">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="m21 21-4.3-4.3"/>
+                  <path d="M11 8v6M8 11h6"/>
+                </svg>
+              </div>
+              <span class="service-card__badge service-card__badge--accent">Горячий спрос</span>
+            </div>
+            <h3 class="service-card__title">Контекстная реклама</h3>
+            <p class="service-card__desc">
+              Привлечение клиентов, которые прямо сейчас ищут ваши товары или услуги в Поиске Яндекса, РСЯ и на Картах, с фокусом на окупаемость.
+            </p>
+            <ul class="service-card__list">
+              <li>Сбор целевой семантики и глубокая минус-словаризация</li>
+              <li>Настройка Поиска, РСЯ и товарных кампаний</li>
+              <li>Подключение Яндекс Метрики, целей и коллтрекинга</li>
+              <li>Отсечение нецелевого и мусорного трафика</li>
+            </ul>
+            <div class="service-card__footer">
+              <div class="service-card__price">
+                <span class="service-card__price-label">Стоимость ведения</span>
+                <span class="service-card__price-value">от 30 000 ₽ / мес</span>
+              </div>
+              <a class="btn btn--accent btn--full service-cta" href="#audit" data-service="Контекстная реклама">
+                Заказать аудит
+              </a>
+            </div>
+          </article>
+
+          <!-- SMM -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+              </div>
+              <span class="service-card__badge">Доверие и бренд</span>
+            </div>
+            <h3 class="service-card__title">SMM-продвижение</h3>
+            <p class="service-card__desc">
+              Системное ведение и упаковка сообществ ВКонтакте и каналов в Telegram: формируем доверие к бренду и превращаем подписчиков в покупателей.
+            </p>
+            <ul class="service-card__list">
+              <li>Контент-стратегия и рубрикатор под задачи бизнеса</li>
+              <li>Дизайн-упаковка сообщества и визуальная сетка</li>
+              <li>Воронки прогрева, чат-боты и комьюнити-менеджмент</li>
+              <li>Анализ вовлечённости и конверсии из контента</li>
+            </ul>
+            <div class="service-card__footer">
+              <div class="service-card__price">
+                <span class="service-card__price-label">Стоимость ведения</span>
+                <span class="service-card__price-value">от 28 000 ₽ / мес</span>
+              </div>
+              <a class="btn btn--primary btn--full service-cta" href="#audit" data-service="SMM-продвижение">
+                Заказать аудит
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел Команда -->
+    <section class="section section--tinted" id="team">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Команда</span>
+          <h2 class="section__title">Эксперты, которые отвечают за ваш результат</h2>
+          <p class="section__subtitle">
+            Над каждым проектом работает профильная команда — от маркетинговой стратегии до настройки аналитики.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-card__avatar" aria-hidden="true">
+              <span>АН</span>
+            </div>
+            <h3 class="team-card__name">Никита Максимов</h3>
+            <p class="team-card__role">Руководитель агентства и стратег</p>
+            <p class="team-card__bio">
+              7 лет в перформанс-маркетинге. Разрабатывает медиапланы и стратегии масштабирования волгоградских компаний на рынок РФ.
+            </p>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__avatar" aria-hidden="true">
+              <span>ЕК</span>
+            </div>
+            <h3 class="team-card__name">Саша Сергеев</h3>
+            <p class="team-card__role">Ведущий специалист по контекстной рекламе</p>
+            <p class="team-card__bio">
+              Сертифицированный эксперт Яндекс Директ. Снижает стоимость заявки в среднем на 35–45% за счёт глубокой аналитики и чистки трафика.
+            </p>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__avatar" aria-hidden="true">
+              <span>ДМ</span>
+            </div>
+            <h3 class="team-card__name">Виталий Акимов</h3>
+            <p class="team-card__role">Старший таргетолог</p>
+            <p class="team-card__bio">
+              Более 60 успешных запусков в ВКонтакте и Telegram Ads для локальных сетей, медицины, общепита и B2B-производств.
+            </p>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__avatar" aria-hidden="true">
+              <span>АС</span>
+            </div>
+            <h3 class="team-card__name">Роман Иванов</h3>
+            <p class="team-card__role">SMM-директор и контент-стратег</p>
+            <p class="team-card__bio">
+              Выстраивает контент-воронки, которые повышают узнаваемость бренда и доводят подписчиков до заявки без навязчивых продаж.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел Форма заявки на бесплатный аудит -->
+    <section class="section audit-section" id="audit">
+      <div class="container">
+        <div class="audit-box">
+          <div class="audit-box__info">
+            <span class="section__eyebrow section__eyebrow--light">Бесплатный аудит</span>
+            <h2 class="audit-box__title">Получите детальный аудит вашей рекламы бесплатно</h2>
+            <p class="audit-box__subtitle">
+              Проверим ваши текущие рекламные кампании, сайт или соцсети за 24 часа и покажем, где бизнес теряет бюджет и как увеличить поток заявок.
+            </p>
+            <ul class="audit-checklist">
+              <li>Разбор ошибок в настройках таргета и контекста</li>
+              <li>Поиск нецелевых расходов и точек слива бюджета</li>
+              <li>План точек роста на 30 дней с прогнозом по лидам и CPL</li>
+              <li>Готовый документ с рекомендациями — без обязательств</li>
+            </ul>
+          </div>
+
+          <div class="audit-box__form-wrap">
+            <form class="audit-form" id="auditForm" novalidate>
+              <h3 class="audit-form__title">Заявка на бесплатный аудит</h3>
+
+              <div class="form-group">
+                <label class="form-label" for="clientName">Ваше имя <span aria-hidden="true">*</span></label>
+                <input
+                  class="form-input"
+                  id="clientName"
+                  name="name"
+                  type="text"
+                  placeholder="Например, Алексей"
+                  minlength="2"
+                  maxlength="60"
+                  required
+                >
+                <span class="form-error" id="errorName" role="alert"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="clientPhone">Телефон <span aria-hidden="true">*</span></label>
+                  <input
+                    class="form-input"
+                    id="clientPhone"
+                    name="phone"
+                    type="tel"
+                    placeholder="+7 (900) 123-45-67"
+                    pattern="^\+?[0-9\s\-\(\)]{10,18}$"
+                    title="Введите корректный номер телефона, например +7 (900) 123-45-67"
+                    required
+                  >
+                  <span class="form-error" id="errorPhone" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="clientEmail">E-mail <span aria-hidden="true">*</span></label>
+                  <input
+                    class="form-input"
+                    id="clientEmail"
+                    name="email"
+                    type="email"
+                    placeholder="name@company.ru"
+                    required
+                  >
+                  <span class="form-error" id="errorEmail" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="clientService">Интересующее направление</label>
+                  <select class="form-input" id="clientService" name="service">
+                    <option value="Комплексный аудит">Комплексный аудит рекламы</option>
+                    <option value="Таргетированная реклама">Таргетированная реклама</option>
+                    <option value="Контекстная реклама">Контекстная реклама</option>
+                    <option value="SMM-продвижение">SMM-продвижение</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="clientProject">Сайт, группа ВК или сфера</label>
+                  <input
+                    class="form-input"
+                    id="clientProject"
+                    name="project"
+                    type="text"
+                    placeholder="vk.com/brand или ниша"
+                    maxlength="120"
+                  >
+                </div>
+              </div>
+
+              <label class="form-checkbox">
+                <input id="clientConsent" type="checkbox" required>
+                <span>Соглашаюсь на обработку персональных данных для связи по заявке</span>
+              </label>
+              <span class="form-error" id="errorConsent" role="alert"></span>
+
+              <button class="btn btn--accent btn--lg btn--full" type="submit">
+                Получить бесплатный аудит
+              </button>
+
+              <div class="form-success" id="formSuccess" hidden role="status" aria-live="polite">
+                <div class="form-success__icon" aria-hidden="true">✓</div>
+                <div>
+                  <p class="form-success__title">Заявка #<span id="ticketNumber"></span> принята!</p>
+                  <p class="form-success__text" id="formSuccessDetails"></p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел Контакты -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Контакты</span>
+          <h2 class="section__title">Всегда на связи в Волгограде и онлайн</h2>
+          <p class="section__subtitle">
+            Приезжайте на встречу в офис или оставьте заявку на дистанционную консультацию для бизнеса из любого региона.
+          </p>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-card">
+            <span class="contact-card__label">Офис в Волгограде</span>
+            <p class="contact-card__value">пр-кт им. В.И. Ленина, д. 56А, офис 412</p>
+            <p class="contact-card__note">Пн–Пт: 09:00 – 19:00 (МСК)</p>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-card__label">Телефон</span>
+            <p class="contact-card__value">
+              <a href="tel:+78442550126">+7 (8442) 55-01-26</a>
+            </p>
+            <p class="contact-card__note">Оперативный ответ в рабочее время</p>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-card__label">Электронная почта</span>
+            <p class="contact-card__value">
+              <a href="mailto:info@gorod-ohvat.ru">info@gorod-ohvat.ru</a>
+            </p>
+            <p class="contact-card__note">Для брифов, реквизитов и предложений</p>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-card__label">Мессенджеры и соцсети</span>
+            <div class="contact-socials">
+              <a class="social-pill" href="#audit">Telegram</a>
+              <a class="social-pill" href="#audit">ВКонтакте</a>
+            </div>
+            <p class="contact-card__note">Консультации по всей России</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="logo logo--light" href="#hero">
+          <img class="logo__icon" src="assets/logo.svg" alt="" width="34" height="34">
+          <span class="logo__text">
+            <span class="logo__name">Городской охват</span>
+            <span class="logo__tagline">Знаем Волгоград, продаем по всей стране!</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="#about">О нас</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#services">Услуги</a>
+        <a href="#team">Команда</a>
+        <a href="#audit">Бесплатный аудит</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="footer__copy">
+        <span>© 2026 Онлайн-агентство «Городской охват»</span>
+        <span>Курсовой проект • Максимов Н.А., ИС-4-2</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
